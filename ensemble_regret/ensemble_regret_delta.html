@@ -1,0 +1,26 @@
+<html><head><meta charset='utf-8'><style>body{font-family:sans-serif}table{border-collapse:collapse}td,th{border:1px solid #bbb;padding:6px 12px;text-align:center}th{background:#f0f0f0}td.l{text-align:left;font-weight:bold}tr.avg td{border-top:3px double #888}</style></head><body>
+<h3>Balanced Acc: ensemble (average) vs aligned detector, relative delta</h3>
+<table><tr><th>Detector</th><th>blurbg_strong</th><th>blurbg_subtle</th><th>enhance_portrait</th><th>sky_bluedrama</th><th>subject_pop</th><th>Detector average</th><th>Detector mean |Δ|</th></tr>
+<tr><td class='l'>CLIP-D</td><td style="background:rgba(46,160,67,0.20);color:#0a5c1e">+0.63%</td><td style="background:rgba(218,54,51,0.15);color:#8a1515">-0.05%</td><td style="background:rgba(218,54,51,0.15);color:#8a1515">-0.03%</td><td style="background:rgba(218,54,51,0.17);color:#8a1515">-0.26%</td><td style="background:rgba(46,160,67,0.17);color:#0a5c1e">+0.28%</td><td style="background:rgba(46,160,67,0.16);color:#0a5c1e">+0.11%</td><td>0.25%</td></tr>
+<tr><td class='l'>R50_TF</td><td style="background:rgba(218,54,51,0.70);color:#8a1515">-6.78%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.46%</td><td>+0.00%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.54%</td><td style="background:rgba(46,160,67,0.25);color:#0a5c1e">+1.29%</td><td style="background:rgba(218,54,51,0.22);color:#8a1515">-0.90%</td><td>1.81%</td></tr>
+<tr><td class='l'>R50_nodown</td><td style="background:rgba(218,54,51,0.20);color:#8a1515">-0.56%</td><td style="background:rgba(218,54,51,0.18);color:#8a1515">-0.31%</td><td>+0.00%</td><td style="background:rgba(218,54,51,0.17);color:#8a1515">-0.28%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.55%</td><td style="background:rgba(218,54,51,0.16);color:#8a1515">-0.12%</td><td>0.34%</td></tr>
+<tr class="avg"><td class='l'>Preset average</td><td style="background:rgba(218,54,51,0.33);color:#8a1515">-2.24%</td><td style="background:rgba(46,160,67,0.15);color:#0a5c1e">+0.03%</td><td style="background:rgba(218,54,51,0.15);color:#8a1515">-0.01%</td><td>+0.00%</td><td style="background:rgba(46,160,67,0.21);color:#0a5c1e">+0.71%</td><td style="background:rgba(218,54,51,0.17);color:#8a1515">-0.30%</td><td></td></tr>
+<tr><td class='l'>Preset mean |Δ|</td><td>2.66%</td><td>0.28%</td><td>0.01%</td><td>0.36%</td><td>0.71%</td><td></td><td>0.80%</td></tr>
+</table>
+<h3>Raw values (aligned / ensemble)</h3><table><tr><th>Detector</th><th>Preset</th><th>Aligned (ideal)</th><th>Ensemble (avg)</th><th>Delta</th></tr>
+<tr><td class='l'>CLIP-D</td><td>blurbg_strong</td><td>95.23%</td><td>95.83%</td><td style="background:rgba(46,160,67,0.20);color:#0a5c1e">+0.63%</td></tr>
+<tr><td class='l'>CLIP-D</td><td>blurbg_subtle</td><td>96.80%</td><td>96.75%</td><td style="background:rgba(218,54,51,0.15);color:#8a1515">-0.05%</td></tr>
+<tr><td class='l'>CLIP-D</td><td>enhance_portrait</td><td>97.58%</td><td>97.55%</td><td style="background:rgba(218,54,51,0.15);color:#8a1515">-0.03%</td></tr>
+<tr><td class='l'>CLIP-D</td><td>sky_bluedrama</td><td>97.63%</td><td>97.38%</td><td style="background:rgba(218,54,51,0.17);color:#8a1515">-0.26%</td></tr>
+<tr><td class='l'>CLIP-D</td><td>subject_pop</td><td>97.58%</td><td>97.85%</td><td style="background:rgba(46,160,67,0.17);color:#0a5c1e">+0.28%</td></tr>
+<tr><td class='l'>R50_TF</td><td>blurbg_strong</td><td>89.98%</td><td>83.88%</td><td style="background:rgba(218,54,51,0.70);color:#8a1515">-6.78%</td></tr>
+<tr><td class='l'>R50_TF</td><td>blurbg_subtle</td><td>86.81%</td><td>87.21%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.46%</td></tr>
+<tr><td class='l'>R50_TF</td><td>enhance_portrait</td><td>98.50%</td><td>98.50%</td><td>+0.00%</td></tr>
+<tr><td class='l'>R50_TF</td><td>sky_bluedrama</td><td>97.70%</td><td>98.23%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.54%</td></tr>
+<tr><td class='l'>R50_TF</td><td>subject_pop</td><td>96.98%</td><td>98.23%</td><td style="background:rgba(46,160,67,0.25);color:#0a5c1e">+1.29%</td></tr>
+<tr><td class='l'>R50_nodown</td><td>blurbg_strong</td><td>95.13%</td><td>94.60%</td><td style="background:rgba(218,54,51,0.20);color:#8a1515">-0.56%</td></tr>
+<tr><td class='l'>R50_nodown</td><td>blurbg_subtle</td><td>95.68%</td><td>95.38%</td><td style="background:rgba(218,54,51,0.18);color:#8a1515">-0.31%</td></tr>
+<tr><td class='l'>R50_nodown</td><td>enhance_portrait</td><td>96.70%</td><td>96.70%</td><td>+0.00%</td></tr>
+<tr><td class='l'>R50_nodown</td><td>sky_bluedrama</td><td>96.70%</td><td>96.43%</td><td style="background:rgba(218,54,51,0.17);color:#8a1515">-0.28%</td></tr>
+<tr><td class='l'>R50_nodown</td><td>subject_pop</td><td>95.90%</td><td>96.43%</td><td style="background:rgba(46,160,67,0.19);color:#0a5c1e">+0.55%</td></tr>
+</table></body></html>

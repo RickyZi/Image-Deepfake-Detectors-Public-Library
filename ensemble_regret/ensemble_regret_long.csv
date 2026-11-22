@@ -1,0 +1,16 @@
+family,detector,preset,aligned_key,aligned_ideal,ensemble_avg,delta_rel_pct,delta_abs_pp
+blurbg_family,CLIP-D,blurbg_strong,CLIP-D_ft@adaptive_blurbg_strong,0.9523,0.9583,0.6301,0.6000
+blurbg_family,CLIP-D,blurbg_subtle,CLIP-D_ft@adaptive_blurbg_subtle,0.9680,0.9675,-0.0517,-0.0500
+family_enhance_portrait,CLIP-D,enhance_portrait,CLIP-D_ft@adaptive_enhance_portrait,0.9758,0.9755,-0.0307,-0.0300
+family_sky_bluedrama,CLIP-D,sky_bluedrama,CLIP-D_ft@adaptive_sky_bluedrama,0.9763,0.9738,-0.2561,-0.2500
+family_subject_pop,CLIP-D,subject_pop,CLIP-D_ft@adaptive_subject_pop,0.9758,0.9785,0.2767,0.2700
+blurbg_family,R50_TF,blurbg_strong,R50_TF_ft_unfreezeL4@adaptive_blurbg_strong,0.8998,0.8388,-6.7793,-6.1000
+blurbg_family,R50_TF,blurbg_subtle,R50_TF_ft_unfreezeL4@adaptive_blurbg_subtle,0.8681,0.8721,0.4608,0.4000
+family_enhance_portrait,R50_TF,enhance_portrait,R50_TF_ft_unfreezeL4@adaptive_enhance_portrait,0.9850,0.9850,0.0000,0.0000
+family_sky_bluedrama,R50_TF,sky_bluedrama,R50_TF_ft_unfreezeL4@adaptive_sky_bluedrama,0.9770,0.9823,0.5425,0.5300
+family_subject_pop,R50_TF,subject_pop,R50_TF_ft_unfreezeL4@adaptive_subject_pop,0.9698,0.9823,1.2889,1.2500
+blurbg_family,R50_nodown,blurbg_strong,R50_nodown_ft_unfreezeL4@adaptive_blurbg_strong,0.9513,0.9460,-0.5571,-0.5300
+blurbg_family,R50_nodown,blurbg_subtle,R50_nodown_ft_unfreezeL4@adaptive_blurbg_subtle,0.9568,0.9538,-0.3135,-0.3000
+family_enhance_portrait,R50_nodown,enhance_portrait,R50_nodown_ft_unfreezeL4@adaptive_enhance_portrait,0.9670,0.9670,0.0000,0.0000
+family_sky_bluedrama,R50_nodown,sky_bluedrama,R50_nodown_ft_unfreezeL4@adaptive_sky_bluedrama,0.9670,0.9643,-0.2792,-0.2700
+family_subject_pop,R50_nodown,subject_pop,R50_nodown_ft_unfreezeL4@adaptive_subject_pop,0.9590,0.9643,0.5527,0.5300

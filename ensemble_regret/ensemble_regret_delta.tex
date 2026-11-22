@@ -1,0 +1,17 @@
+% requires \usepackage[table]{xcolor}
+\begin{table}[t]
+\centering
+\caption{Relative change in Balanced Acc of the ensemble (average) w.r.t. the aligned detector.}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Detector & blurbg\_strong & blurbg\_subtle & enhance\_portrait & sky\_bluedrama & subject\_pop & Detector average & Detector mean |Δ| \\
+\midrule
+CLIP-D & \cellcolor{green!20}+0.63\% & \cellcolor{red!20}-0.05\% & \cellcolor{red!20}-0.03\% & \cellcolor{red!20}-0.26\% & \cellcolor{green!20}+0.28\% & \cellcolor{green!20}+0.11\% & 0.25\% \\
+R50\_TF & \cellcolor{red!20}-6.78\% & \cellcolor{green!20}+0.46\% & +0.00\% & \cellcolor{green!20}+0.54\% & \cellcolor{green!20}+1.29\% & \cellcolor{red!20}-0.90\% & 1.81\% \\
+R50\_nodown & \cellcolor{red!20}-0.56\% & \cellcolor{red!20}-0.31\% & +0.00\% & \cellcolor{red!20}-0.28\% & \cellcolor{green!20}+0.55\% & \cellcolor{red!20}-0.12\% & 0.34\% \\
+\midrule
+Preset average & \cellcolor{red!20}-2.24\% & \cellcolor{green!20}+0.03\% & \cellcolor{red!20}-0.01\% & +0.00\% & \cellcolor{green!20}+0.71\% & \cellcolor{red!20}-0.30\% &  \\
+Preset mean |Δ| & 2.66\% & 0.28\% & 0.01\% & 0.36\% & 0.71\% &  & 0.80\% \\
+\bottomrule
+\end{tabular}
+\end{table}
