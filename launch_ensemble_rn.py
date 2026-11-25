@@ -44,6 +44,8 @@ import shutil
 import argparse
 import yaml
 
+from launcher import resolve_dataset_path
+
 
 def load_yaml(path):
     with open(path) as f:
@@ -73,6 +75,8 @@ def image_results_path(results_root, weights_name, preset, arch, ft, unfreeze, d
     tag  = 'ft' if ft else 'pretrained'
     tag += '_unfreezeL4' if unfreeze else ''
     det_tag = DETECTOR_RESULT_TAG.get(arch, arch)
+
+    # <results_root>/<arch>/ensemble/<weights_name>/<dataset>/<arch>_<tag>/<data_keys>/image_results.json
     return os.path.join(
         results_root, weights_name, dataset_tag,
         f'{det_tag}_{tag}', data_keys,
@@ -87,7 +91,7 @@ def run_ensemble(ensemble_cfg, project_root):
     weights_name = meta.get('weights_name', 'pretrained')
     config_dir   = meta.get('config_dir',   'configs')
     report_tag   = meta.get('report_tag',   'ensemble')
-    results_root = meta.get('results_root', "/second-disk/Image-Deepfake-Detectors-Public-Library/results/ensemble/")
+    results_root = meta.get('results_root', "/second-disk/Image-Deepfake-Detectors-Public-Library/results/")
 
     if not detector:
         raise ValueError("ensemble config must have a 'meta.detector' field")
@@ -119,7 +123,7 @@ def run_ensemble(ensemble_cfg, project_root):
 
         print(f'\n[ensemble] === group: {group_name} ===') # blurb_strong/subtle/...
 
-        group_data_root   = group['data_root']
+        group_data_root   = resolve_dataset_path(group['data_root'])
         group_split_file  = group.get('split_file', split_file_fallback)
         group_data_keys   = group['data_keys']
         group_device      = group.get('device', 'cuda:0')

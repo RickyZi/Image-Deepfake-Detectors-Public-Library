@@ -48,6 +48,7 @@ import tempfile
 import shutil
 import argparse
 import yaml
+from launcher import resolve_dataset_path
 
 
 def load_yaml(path):
@@ -105,7 +106,7 @@ def run_ensemble(ensemble_cfg, project_root):
 
         print(f'\n[ensemble] === group: {group_name} ===')
 
-        group_data_root   = group['data_root']
+        group_data_root   = resolve_dataset_path(group['data_root'])
         group_split_file  = group.get('split_file', split_file_fallback)
         group_data_keys   = group['data_keys']
         group_device      = group.get('device', 'cuda:0')

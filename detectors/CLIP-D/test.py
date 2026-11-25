@@ -253,18 +253,18 @@ if __name__ == "__main__":
 
     results_root = Path(
         "/second-disk/Image-Deepfake-Detectors-Public-Library"
-    ) / ("generalization_results" if settings.trn_dataset else "results") / (settings.detector)
+    ) / ("generalization_results" if settings.trn_dataset else "results") 
 
     if settings.ensemble:
         model_dir = Path("ensemble") / (
             f"{settings.name}_{settings.social}" if settings.social else settings.name
         )
     elif any(sub in str(settings.data_root) for sub in ['Facebook', 'Telegram', 'Twitter']):
-        model_dir = Path(f"{settings.name}_social")
+        model_dir = settings.detector / Path(f"{settings.name}_social")
     elif settings.social:
-        model_dir = Path(f"{settings.name}_{settings.social}")
+        model_dir = settings.detector / Path(f"{settings.name}_{settings.social}")
     else:
-        model_dir = Path(settings.name)
+        model_dir = settings.detector / Path(settings.name)
 
     run_dir = results_root / model_dir / evaluation_name / f"CLIP-D_{tag}"
     output_dir = run_dir / str(settings.data_keys)
